@@ -52,3 +52,6 @@ footer{max-width:1040px;margin:0 auto;padding:10px 22px 70px;border-top:1px soli
 footer p{margin:24px 0 8px}small{color:var(--dim)}
 @media(max-width:900px){.hero h1{font-size:48px}.grid{grid-template-columns:1fr 1fr}.shots{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:680px){.hero{min-height:0;background:linear-gradient(180deg,rgba(7,11,31,.9),rgba(7,11,31,.6) 60%,rgba(7,11,31,.95)),var(--sahne) 70% center/cover no-repeat}.hero-in{flex-direction:column;align-items:stretch;padding-top:96px}.hero-text{padding-bottom:20px}.hero h1{font-size:42px}.hero-phone{width:230px;margin:0 auto -60px}.grid,.two{grid-template-columns:1fr}.shots{grid-template-columns:repeat(2,1fr)}main{padding-top:84px}.top{position:static;padding-bottom:0}.hero-in{padding-top:30px}}
+
+.badge-link{background:var(--pink);border-color:var(--pink);color:var(--bg);font-size:17px;font-weight:700;padding:12px 22px;text-decoration:none}
+.badge-link:hover,.badge-link:focus-visible{filter:brightness(1.1)}
